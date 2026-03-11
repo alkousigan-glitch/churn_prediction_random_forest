@@ -1,13 +1,13 @@
-Customer Churn Prediction using Random Forest
-A machine learning project to predict whether a telecom customer will churn based on their usage behavior.
+#Customer Churn Prediction using Random Forest
+##A machine learning project to predict whether a telecom customer will churn based on their usage behavior.
 
-Dataset
+##Dataset
 
 3157 records and 14 features
 Target column : Churn (1 = Churned, 0 = Not Churned)
 
 
-What This Notebook Does
+##What This Notebook Does
 
 Loads and cleans the telecom churn dataset
 Handles missing values using mean and mode
@@ -17,7 +17,7 @@ Applies RFE to select the top 10 features
 Retrains and evaluates the final model
 
 
-Results
+##Results
 MetricScoreAccuracy94%Churn Precision89%Churn Recall72%Churn F1-Score80%
 
 Libraries Used
